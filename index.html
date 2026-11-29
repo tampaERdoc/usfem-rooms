@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Reserve shared space on the fifth floor of 1 Davis, with links to TGH FHSC floors 5 and 6.">
+<meta name="description" content="Reserve USF Emergency Medicine space on the fifth floor of 1 Davis, with links to TGH FHSC floors 5 and 6.">
 <title>USF EM Space Reservations</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -93,6 +93,15 @@
     .contact:nth-last-child(-n+2){border-bottom:1px solid var(--line)}
     .contact:last-child{border-bottom:0}
   }
+  .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .steps li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;box-shadow:var(--shadow)}
+  .steps .n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-family:"Archivo";font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center}
+  .rules{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .rule{background:var(--green);color:#fff;border-radius:10px;padding:16px}
+  .rule h3{margin:0 0 6px;font-size:15px;font-weight:600}
+  .rule p{margin:0;font-size:14px;color:#E3F2EA}
+  .btn.ghost{background:transparent;color:var(--green-ink);border-color:var(--green)}
+  @media (max-width:720px){.steps,.rules{grid-template-columns:1fr}}
   @media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -104,7 +113,6 @@
       <h1>USF EM Space Reservations</h1>
       <p class="where">1 Davis fifth floor, plus TGH FHSC floors 5 and 6</p>
     </div>
-    <span class="hours">1 Davis &middot; 7 days, 6:00 AM &ndash; 9:00 PM</span>
   </div>
 </header>
 
@@ -112,63 +120,89 @@
 
   <section>
     <div class="sec-head">
-      <h2>1 Davis &mdash; fifth floor spaces</h2>
-      <span class="note">Priority designations guide who a space is held for; all six are bookable by anyone with a USF sign-in.</span>
+      <h2>1 Davis fifth floor spaces</h2>
+      <span class="note">Four spaces, all reserved through one Microsoft Bookings page.</span>
     </div>
 
     <div class="spaces">
       <article class="space">
         <div class="space-top">
-          <div><p class="space-name">Office 1</p><p class="space-kind">Private office</p></div>
-          <span class="chip">Social Medicine &amp; Research</span>
+          <div><p class="space-name">504H</p><p class="space-kind">Office</p></div>
+          <span class="chip">Office 1</span>
         </div>
         <div class="durations"><span class="cap">Blocks</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
       </article>
-
       <article class="space">
         <div class="space-top">
-          <div><p class="space-name">Office 2</p><p class="space-kind">Private office</p></div>
-          <span class="chip">UME Faculty</span>
+          <div><p class="space-name">504D</p><p class="space-kind">Shared office</p></div>
+          <span class="chip">Office 2</span>
         </div>
         <div class="durations"><span class="cap">Blocks</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
       </article>
-
-      <article class="space">
-        <div class="space-top">
-          <div><p class="space-name">Office 3</p><p class="space-kind">Private office</p></div>
-          <span class="chip">Social Medicine</span>
-        </div>
-        <div class="durations"><span class="cap">Blocks</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
-      </article>
-
-      <article class="space">
-        <div class="space-top">
-          <div><p class="space-name">Office 4</p><p class="space-kind">Private office</p></div>
-          <span class="chip">GME Faculty</span>
-        </div>
-        <div class="durations"><span class="cap">Blocks</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
-      </article>
-
-      <article class="space">
-        <div class="space-top">
-          <div><p class="space-name">504</p><p class="space-kind">Classroom</p></div>
-          <span class="chip open">Open booking</span>
-        </div>
-        <div class="durations"><span class="cap">Blocks</span><span class="slot">1 hr</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
-      </article>
-
       <article class="space">
         <div class="space-top">
           <div><p class="space-name">503</p><p class="space-kind">Conference room</p></div>
-          <span class="chip open">Open booking</span>
+          <span class="chip">Conference</span>
+        </div>
+        <div class="durations"><span class="cap">Blocks</span><span class="slot">1 hr</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
+      </article>
+      <article class="space">
+        <div class="space-top">
+          <div><p class="space-name">504C</p><p class="space-kind">Classroom</p></div>
+          <span class="chip">Classroom</span>
         </div>
         <div class="durations"><span class="cap">Blocks</span><span class="slot">1 hr</span><span class="slot">2 hr</span><span class="slot">4 hr</span><span class="slot">8 hr</span></div>
       </article>
     </div>
 
     <div class="booknow">
-      <p>All six spaces are reserved through one Microsoft Bookings page. Choose the room and length, then pick a time.</p>
+      <p>Choose the room and length, pick a date and start time, then enter your contact information and book.</p>
       <a class="btn" href="https://bookings.cloud.microsoft/book/1DavisFloor5@bookings.usf.edu/?ismsaljsauthenabled" target="_blank" rel="noopener">Reserve a 1 Davis space</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>How to book</h2>
+      <span class="note">Reservations are managed in Microsoft Bookings.</span>
+    </div>
+    <ol class="steps">
+      <li><span class="n">1</span><span><strong>Select a service.</strong> Each room is listed with its booking lengths, for example Office 1 (504H) 2 hours.</span></li>
+      <li><span class="n">2</span><span><strong>Select staff.</strong> Choose the room listed or leave it on Anyone.</span></li>
+      <li><span class="n">3</span><span><strong>Select a date and start time.</strong></span></li>
+      <li><span class="n">4</span><span><strong>Enter your contact information and book.</strong> You will get a confirmation email.</span></li>
+    </ol>
+    <div class="booknow">
+      <p>No USF email, need a different time block, or think a reservation you made before this page started is missing? Contact Audrey Abram.</p>
+      <a class="btn ghost" href="mailto:aabram@usf.edu?cc=MCOM-emergencymedicine@usf.edu&amp;subject=USF%20EM%20space%20reservation">Email Audrey</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>House rules</h2>
+      <span class="note">Please leave each space ready for the next person.</span>
+    </div>
+    <div class="rules">
+      <div class="rule"><h3>Return furniture</h3><p>If you move furniture, return it to the space where you found it.</p></div>
+      <div class="rule"><h3>Cancel if needed</h3><p>If you no longer need the space, cancel online so others can use it.</p></div>
+      <div class="rule"><h3>Leave it ready</h3><p>Tidy up after yourself and your group and leave the space ready for others.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Questions about 1 Davis spaces</h2>
+    </div>
+    <div class="contacts">
+      <div class="contact">
+        <span class="who">Audrey Abram <span>USF EM Department Communications</span></span>
+        <span class="how"><a href="mailto:aabram@usf.edu?cc=MCOM-emergencymedicine@usf.edu&amp;subject=USF%20EM%20space%20reservation">aabram@usf.edu</a></span>
+      </div>
+      <div class="contact">
+        <span class="who">USF EM department mailbox <span>backup</span></span>
+        <span class="how"><a href="mailto:MCOM-emergencymedicine@usf.edu">MCOM-emergencymedicine@usf.edu</a></span>
+      </div>
     </div>
   </section>
 
@@ -258,7 +292,7 @@
       <div class="linkcol">
         <p class="colhead">1 Davis</p>
         <ul class="floorlinks">
-          <li><a href="https://bookings.cloud.microsoft/book/1DavisFloor5@bookings.usf.edu/?ismsaljsauthenabled" target="_blank" rel="noopener">Floor 5 &mdash; offices, 504, 503 <span class="arrow">Book &rarr;</span></a></li>
+          <li><a href="https://bookings.cloud.microsoft/book/1DavisFloor5@bookings.usf.edu/?ismsaljsauthenabled" target="_blank" rel="noopener">Floor 5 &mdash; 504H, 504D, 504C, 503 <span class="arrow">Book &rarr;</span></a></li>
         </ul>
       </div>
       <div class="linkcol">
@@ -273,7 +307,7 @@
   </section>
 
   <footer>
-    <strong>USF EM Space Reservations</strong> &middot; Department of Emergency Medicine, USF Health Morsani College of Medicine. Booking requires a USF sign-in. Report a space problem to USF Health Facilities.
+    <strong>USF EM Space Reservations</strong> &middot; Department of Emergency Medicine, USF Health Morsani College of Medicine. Questions about 1 Davis spaces go to Audrey Abram (aabram@usf.edu). Report a building problem to USF Health Facilities.
   </footer>
 
 </main>
